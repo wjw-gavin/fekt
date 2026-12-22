@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   test:
-    runs-on: macos-26
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
 
@@ -41,7 +41,7 @@ jobs:
           directory: ./packages/tskit/tests/coverage
 
   build:
-    runs-on: macos-26
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
 
@@ -62,7 +62,7 @@ jobs:
         run: pnpm -r run build
 
   typecheck:
-    runs-on: macos-26
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
 
@@ -83,7 +83,7 @@ jobs:
         run: pnpm -r run typecheck
 
   lint:
-    runs-on: macos-26
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
 
